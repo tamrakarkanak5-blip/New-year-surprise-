@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ⭐ STAR BACKGROUND */
+.stars-bg {
+  height: 100vh;
+  background: radial-gradient(circle, #1a237e, #020024);
+  overflow: hidden;
+}
+
+.stars-bg::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-image: url("https://www.transparenttextures.com/patterns/stardust.png");
+  opacity: 0.4;
+}
+
+/* POPUP */
+.popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-box {
+  background: #0d1b3d;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  max-width: 400px;
+  color: white;
+}
+
+.popup-box h1 {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.question {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.yellow-btn {
+  background: gold;
+  border: none;
+  padding: 15px 30px;
+  font-size: 18px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* 🎆 SURPRISE PAGE */
+.dark-bg {
+  background: black;
+  color: white;
+  height: 100vh;
+  overflow: hidden;
+}
+
+canvas {
+  position: fixed;
+  inset: 0;
+}
+
+.surprise-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40vh;
+}
+
+.calligraphy {
+  font-family: cursive;
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.note {
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+/* CHARACTERS */
+.characters span {
+  position: absolute;
+  bottom: 10%;
+  animation: float 6s infinite;
+}
+
+.characters span:nth-child(1) { left: 10%; }
+.characters span:nth-child(2) { left: 45%; animation-delay: 2s; }
+.characters span:nth-child(3) { left: 80%; animation-delay: 4s; }
+
+@keyframes float {
+  0% { transform: translateY(0); opacity: 0; }
+  50% { opacity: 1; }
+  100% { transform: translateY(-120px); opacity: 0; }
+}
